@@ -2,7 +2,7 @@
 
 Custom ZMK v0.3 firmware module and configuration for the
 [beekeeb Toucan2](https://github.com/beekeeb/zmk-keyboard-toucan2) split
-keyboard, designed to pair with [VMK Studio](https://github.com/hauntedfail/vmk_studio).
+keyboard, designed to pair with [VMK Studio](https://github.com/SIDECHANNEL1/vmk_studio).
 Includes per-endpoint "Toggle Ctrl GUI" (`CG_TOGG`), QMK-style release-based
 Mod-Tap quick-tap, OS-aware trackpad pinch/smart-zoom/3-finger swipes, eager
 debounce, 125 Hz TPS43 active polling, zero-delta split relay filtering,
